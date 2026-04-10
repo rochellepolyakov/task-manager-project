@@ -21,7 +21,7 @@ This project is a task management application built using Next.js. It allows use
 4. Open http://localhost:3000
 
 ## AI Usage Log
-I used AI tools (ChatGPT) to help:
+I used AI tools (ChatGPT and Cursor) to help:
 - Structure the project components
 - Understand React state management
 - Write and refine code comments
